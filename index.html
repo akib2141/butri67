@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d1c">
+<title>butri nonchalant ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<div id="sparkles" aria-hidden="true"></div>
+<header class="hero">
+  <div class="eyebrow"><span></span> A LITTLE WORLD OF YOU <span></span></div>
+  <div class="arc-wrap" aria-label="butri nonchalant">
+    <svg viewBox="0 0 720 230" role="img">
+      <defs><path id="headingArc" d="M 65,205 Q 360,-28 655,205"/></defs>
+      <text><textPath href="#headingArc" startOffset="50%" text-anchor="middle">butri nonchalant</textPath></text>
+    </svg>
+  </div>
+  <p class="hero-sub">some moments deserve their own universe</p>
+  <div class="ornament">✦ <span>♡</span> ✦</div>
+  <button class="music-button" id="musicToggle"><span class="music-icon">♫</span><span id="musicLabel">Play our song</span><span class="equalizer"><i></i><i></i><i></i><i></i></span></button>
+  <p class="music-note">“Inaam” · Jasleen Royal</p>
+</header>
+
+<main>
+  <section class="intro reveal">
+    <p class="section-kicker">A COLLECTION OF LITTLE FOREVERS</p>
+    <h1>Every frame feels<br><em>a little like magic.</em></h1>
+    <p class="intro-copy">Not a perfect story. Just beautiful little moments, saved here because they mean something.</p>
+    <div class="thin-line"><span>♡</span></div>
+  </section>
+
+  <section class="gallery-section reveal">
+    <div class="section-heading"><span>01 / THE MOMENTS</span><span class="heading-right">kept close, always</span></div>
+    <div class="gallery" id="gallery"></div>
+    <div class="gallery-controls">
+      <button id="prevPhoto" aria-label="Previous photo">←</button>
+      <span id="photoCount">01 / 15</span>
+      <button id="nextPhoto" aria-label="Next photo">→</button>
+    </div>
+  </section>
+
+  <section class="video-section reveal">
+    <div class="section-heading"><span>02 / A MOVING MEMORY</span><span class="heading-right">press play</span></div>
+    <div class="video-frame">
+      <div class="video-glow"></div>
+      <video id="memoryVideo" controls playsinline preload="metadata">
+        <source src="assets/memory-video.mp4" type="video/mp4">
+        Your browser does not support this video.
+      </video>
+    </div>
+    <p class="video-caption">A moment that deserves to be replayed.</p>
+  </section>
+
+  <section class="letter reveal">
+    <div class="letter-star">✧</div>
+    <p class="section-kicker">03 / A SMALL NOTE</p>
+    <h2>In a world full of noise,<br><em>you are a favourite detail.</em></h2>
+    <p class="letter-copy">Some people become a beautiful part of our favourite memories without even trying. This little page is for the smiles, the tiny details, and every moment worth keeping.</p>
+    <div class="signature">with a little extra love <span>♡</span></div>
+  </section>
+</main>
+
+<footer><span>MADE OF MEMORIES</span><span>✦</span><span>AND A LITTLE MAGIC</span></footer>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="closeLightbox" aria-label="Close">×</button>
+  <button class="lightbox-prev" id="lightPrev" aria-label="Previous">‹</button>
+  <img id="lightboxImage" alt="A saved memory">
+  <button class="lightbox-next" id="lightNext" aria-label="Next">›</button>
+</div>
+<audio id="song" src="assets/inaam.mp3" preload="metadata" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
